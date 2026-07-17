@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact Desmond Web Strategist to start your digital growth journey. Get a quote for website design, AI automation, and marketing services.">
+  <title>Contact Us | Desmond Web Strategist</title>
+  
+  <meta property="og:title" content="Contact Us | Desmond Web Strategist">
+  <meta property="og:description" content="Get in touch to elevate your digital presence.">
+  <meta property="og:url" content="https://desmondwebstrategist.com/contact.html">
+  
+  <link rel="stylesheet" href="./src/styles/main.css">
+  <link rel="stylesheet" href="./src/styles/animations.css">
+  
+  <script src="./src/js/components/AppHeader.js" defer></script>
+  <script src="./src/js/components/AppFooter.js" defer></script>
+  <script src="./src/js/components/ContactForm.js" defer></script>
+  <script src="./src/js/main.js" defer></script>
+</head>
+<body>
+  
+  <app-header></app-header>
+
+  <main>
+    <section class="section" style="padding-top: var(--spacing-lg);">
+      <div class="container">
+        <div class="text-center animate-fade-in" style="max-width: 800px; margin: 0 auto var(--spacing-xl) auto; text-align: center;">
+          <h1 style="margin-bottom: var(--spacing-sm);">Let's Build Something Extraordinary</h1>
+          <p style="font-size: 1.125rem;">Reach out today to discuss how we can transform your digital presence, automate your workflows, and accelerate your business growth.</p>
+        </div>
+
+        <div class="grid grid-cols-2 gap-lg animate-on-scroll delay-100">
+          <!-- Contact Info -->
+          <div class="contact-info flex-col gap-md">
+            <div class="card">
+              <h3 style="color: var(--color-primary); margin-bottom: var(--spacing-xs);">Direct Contact</h3>
+              <p>Email: <a href="mailto:Desmondwebstrategist@gmail.com" style="color: var(--color-text); font-weight: 500;">Desmondwebstrategist@gmail.com</a></p>
+            </div>
+            
+            <div class="card">
+              <h3 style="color: var(--color-secondary); margin-bottom: var(--spacing-xs);">Connect Online</h3>
+              <div class="flex-col gap-sm" style="margin-top: var(--spacing-sm);">
+                <a href="https://www.facebook.com/profile.php?id=61576826547818" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" style="justify-content: flex-start; border-color: rgba(255,255,255,0.1);">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" style="margin-right: 0.5rem;"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.469h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.469h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+                  Facebook Business Page
+                </a>
+                <a href="https://share.google/fHpSxrtxbZGNb1Y3f" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" style="justify-content: flex-start; border-color: rgba(255,255,255,0.1);">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" style="margin-right: 0.5rem;"><path d="M12.48 10.92v3.28h7.84c-.24 1.84-.853 3.187-1.787 4.133-1.147 1.147-2.933 2.4-6.053 2.4-4.827 0-8.6-3.893-8.6-8.72s3.773-8.72 8.6-8.72c2.6 0 4.507 1.027 5.907 2.347l2.307-2.307C18.747 1.44 16.133 0 12.48 0 5.867 0 .307 5.387.307 12s5.56 12 12.173 12c3.573 0 6.267-1.173 8.373-3.36 2.16-2.16 2.84-5.213 2.84-7.667 0-.76-.053-1.467-.173-2.053H12.48z"/></svg>
+                  Google Business Profile
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Contact Form -->
+          <div class="card" style="padding: var(--spacing-lg);">
+            <form id="contact-form">
+              <div class="form-group">
+                <label for="fullName" class="form-label">Full Name *</label>
+                <input type="text" id="fullName" name="fullName" class="form-control" required placeholder="John Doe">
+              </div>
+              
+              <div class="form-group">
+                <label for="email" class="form-label">Email Address *</label>
+                <input type="email" id="email" name="email" class="form-control" required placeholder="john@example.com">
+              </div>
+
+              <div class="form-group">
+                <label for="businessName" class="form-label">Business Name (Optional)</label>
+                <input type="text" id="businessName" name="businessName" class="form-control" placeholder="Acme Corp">
+              </div>
+
+              <div class="grid grid-cols-2 gap-sm">
+                <div class="form-group">
+                  <label for="facebookPage" class="form-label">Facebook Page (Optional)</label>
+                  <input type="url" id="facebookPage" name="facebookPage" class="form-control" placeholder="https://facebook.com/...">
+                </div>
+                <div class="form-group">
+                  <label for="website" class="form-label">Website (Optional)</label>
+                  <input type="url" id="website" name="website" class="form-control" placeholder="https://...">
+                </div>
+              </div>
+
+              <div class="grid grid-cols-2 gap-sm">
+                <div class="form-group">
+                  <label for="serviceNeeded" class="form-label">Service Needed *</label>
+                  <select id="serviceNeeded" name="serviceNeeded" class="form-control" required style="appearance: none; background-color: var(--color-surface); color: var(--color-text);">
+                    <option value="" disabled selected>Select a service</option>
+                    <option value="Website Design">Website Design</option>
+                    <option value="Landing Page">Landing Page</option>
+                    <option value="Website Redesign">Website Redesign</option>
+                    <option value="AI Automation">AI Automation</option>
+                    <option value="AI Chatbots">AI Chatbots</option>
+                    <option value="Lead Generation">Lead Generation</option>
+                    <option value="SEO Optimization">SEO Optimization</option>
+                    <option value="Social Media Management">Social Media Management</option>
+                    <option value="Graphic Design & Branding">Graphic Design & Branding</option>
+                    <option value="Community Setup (Discord/Gaming)">Community Setup (Discord/Gaming)</option>
+                    <option value="Other">Other</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="budget" class="form-label">Estimated Budget *</label>
+                  <select id="budget" name="budget" class="form-control" required style="appearance: none; background-color: var(--color-surface); color: var(--color-text);">
+                    <option value="" disabled selected>Select a budget</option>
+                    <option value="$100 - $300">$100 - $300</option>
+                    <option value="$300 - $600">$300 - $600</option>
+                    <option value="$600 - $1,000">$600 - $1,000</option>
+                    <option value="$1,000+">$1,000+</option>
+                    <option value="Not Sure">Not Sure</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="deadline" class="form-label">Project Deadline (Optional)</label>
+                <input type="text" id="deadline" name="deadline" class="form-control" placeholder="e.g. Next month, ASAP">
+              </div>
+
+              <div class="form-group">
+                <label for="description" class="form-label">Project Description *</label>
+                <textarea id="description" name="description" class="form-control" rows="5" required placeholder="Tell us about your goals, current challenges, and what you're looking to achieve..."></textarea>
+              </div>
+
+              <div id="form-message" class="form-message" style="display: none; padding: 1rem; border-radius: var(--radius-md); margin-bottom: var(--spacing-sm); font-weight: 500;"></div>
+
+              <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQs Section -->
+    <section class="section" style="background-color: var(--color-surface); margin-top: var(--spacing-xl);">
+      <div class="container">
+        <h2 class="text-center animate-on-scroll" style="text-align: center; margin-bottom: var(--spacing-lg);">Frequently Asked Questions</h2>
+        
+        <div class="grid grid-cols-2 gap-md animate-on-scroll delay-100" style="max-width: 900px; margin: 0 auto;">
+          <div style="margin-bottom: var(--spacing-sm);">
+            <h4 style="color: var(--color-primary); margin-bottom: 0.5rem;">How long does a website take?</h4>
+            <p style="color: var(--color-text-muted);">A standard website typically takes 1-2 weeks from concept to launch, depending on the complexity and how quickly we receive content and feedback.</p>
+          </div>
+          <div style="margin-bottom: var(--spacing-sm);">
+            <h4 style="color: var(--color-secondary); margin-bottom: 0.5rem;">Do you redesign existing websites?</h4>
+            <p style="color: var(--color-text-muted);">Yes, we specialize in transforming outdated websites into modern, professional experiences optimized for speed and higher conversion rates.</p>
+          </div>
+          <div style="margin-bottom: var(--spacing-sm);">
+            <h4 style="color: var(--color-primary); margin-bottom: 0.5rem;">Do you offer AI automation?</h4>
+            <p style="color: var(--color-text-muted);">Absolutely. We build custom AI workflows and chatbots designed to answer customer questions, qualify leads, and save you countless hours of manual work.</p>
+          </div>
+          <div style="margin-bottom: var(--spacing-sm);">
+            <h4 style="color: var(--color-secondary); margin-bottom: 0.5rem;">Can you manage my Facebook page?</h4>
+            <p style="color: var(--color-text-muted);">Yes, we offer professional management of Facebook pages, including consistent branding, content creation, and lead generation campaigns.</p>
+          </div>
+          <div style="margin-bottom: var(--spacing-sm);">
+            <h4 style="color: var(--color-primary); margin-bottom: 0.5rem;">Do you provide ongoing support?</h4>
+            <p style="color: var(--color-text-muted);">Yes, our packages include support periods, and we offer ongoing maintenance and optimization plans to ensure long-term digital success.</p>
+          </div>
+          <div style="margin-bottom: var(--spacing-sm);">
+            <h4 style="color: var(--color-secondary); margin-bottom: 0.5rem;">Can I request custom services?</h4>
+            <p style="color: var(--color-text-muted);">Definitely! We tailor our services to your specific business goals. Reach out to us for a custom quote.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <app-footer></app-footer>
+
+  <!-- Initialize FormHandler inline or from main.js -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      // Ensure ContactFormHandler is loaded
+      if (typeof window.ContactFormHandler !== 'undefined') {
+        new window.ContactFormHandler('contact-form');
+      }
+    });
+  </script>
+</body>
+</html>

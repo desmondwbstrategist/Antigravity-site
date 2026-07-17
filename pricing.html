@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="View pricing for Desmond Web Strategist. Affordable premium website design, AI automation, and digital marketing services.">
+  <title>Pricing | Desmond Web Strategist</title>
+  
+  <meta property="og:title" content="Pricing | Desmond Web Strategist">
+  <meta property="og:description" content="Transparent, scalable pricing for your business growth.">
+  <meta property="og:url" content="https://desmondwebstrategist.com/pricing.html">
+  
+  <link rel="stylesheet" href="./src/styles/main.css">
+  <link rel="stylesheet" href="./src/styles/animations.css">
+  
+  <script src="./src/js/components/AppHeader.js" defer></script>
+  <script src="./src/js/components/AppFooter.js" defer></script>
+  <script src="./src/js/main.js" defer></script>
+  
+  <style>
+    .pricing-card {
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+      position: relative;
+    }
+    .pricing-card ul {
+      margin-top: var(--spacing-sm);
+      margin-bottom: var(--spacing-md);
+      flex-grow: 1;
+    }
+    .pricing-card li {
+      margin-bottom: 0.75rem;
+      display: flex;
+      align-items: flex-start;
+      gap: 0.5rem;
+    }
+    .pricing-card li::before {
+      content: '✓';
+      color: var(--color-secondary);
+      font-weight: bold;
+    }
+    .badge-popular {
+      position: absolute;
+      top: -15px;
+      left: 50%;
+      transform: translateX(-50%);
+      background-color: var(--color-primary);
+      color: white;
+      padding: 0.4rem 1rem;
+      border-radius: var(--radius-full);
+      font-size: 0.875rem;
+      font-weight: 600;
+      white-space: nowrap;
+      box-shadow: 0 4px 12px rgba(97, 0, 191, 0.4);
+    }
+    .elite-card {
+      border-color: var(--color-primary);
+      box-shadow: 0 8px 32px rgba(97, 0, 191, 0.15);
+      transform: scale(1.05);
+      z-index: 2;
+    }
+    @media (max-width: 992px) {
+      .elite-card {
+        transform: scale(1);
+      }
+    }
+    .service-list {
+      columns: 2;
+      column-gap: var(--spacing-lg);
+    }
+    @media (max-width: 768px) {
+      .service-list {
+        columns: 1;
+      }
+    }
+    .service-list li {
+      break-inside: avoid;
+      padding: 1rem;
+      border-bottom: 1px solid var(--color-border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .service-list li:last-child {
+      border-bottom: none;
+    }
+  </style>
+</head>
+<body>
+  
+  <app-header></app-header>
+
+  <main>
+    <section class="section" style="padding-top: var(--spacing-lg); padding-bottom: 0;">
+      <div class="container text-center animate-fade-in">
+        <h1 style="margin-bottom: var(--spacing-sm);">Transparent, Scalable Pricing</h1>
+        <p style="font-size: 1.125rem; max-width: 700px; margin: 0 auto;">Invest in a digital presence that pays for itself. Choose a package that fits your goals, or select individual services to target specific needs.</p>
+      </div>
+    </section>
+
+    <!-- Packages Section -->
+    <section class="section">
+      <div class="container">
+        <div class="grid grid-cols-3 gap-md" style="align-items: center; padding-top: var(--spacing-md);">
+          
+          <!-- Starter Package -->
+          <div class="card pricing-card animate-on-scroll delay-100">
+            <h3>Starter Package</h3>
+            <div style="font-size: 3rem; font-family: var(--font-heading); font-weight: 700; margin: var(--spacing-sm) 0; color: var(--color-text);">
+              $300
+            </div>
+            <p style="color: var(--color-text-muted);">Perfect for startups and small businesses.</p>
+            <ul>
+              <li>Professional business website</li>
+              <li>Mobile responsive design</li>
+              <li>Contact form</li>
+              <li>Basic SEO</li>
+              <li>Google indexing assistance</li>
+              <li>Speed optimization</li>
+              <li>30 days support</li>
+            </ul>
+            <a href="mailto:Desmondwebstrategist@gmail.com?subject=Starter%20Package%20Inquiry" class="btn btn-secondary" style="width: 100%;">Get Started</a>
+          </div>
+
+          <!-- Elite Package -->
+          <div class="card pricing-card elite-card animate-on-scroll delay-200">
+            <div class="badge-popular">Most Popular</div>
+            <h3 style="color: var(--color-primary);">Elite Package</h3>
+            <div style="font-size: 3rem; font-family: var(--font-heading); font-weight: 700; margin: var(--spacing-sm) 0; color: var(--color-text);">
+              $650
+            </div>
+            <p style="color: var(--color-text-muted);">Perfect for growing businesses.</p>
+            <ul>
+              <li><strong>Everything in Starter, plus:</strong></li>
+              <li>Premium custom website</li>
+              <li>Advanced SEO</li>
+              <li>AI chatbot integration</li>
+              <li>Lead generation setup</li>
+              <li>Google Business optimization</li>
+              <li>Facebook page optimization</li>
+              <li>Branding improvements</li>
+              <li>Performance optimization</li>
+              <li>Priority support</li>
+            </ul>
+            <a href="mailto:Desmondwebstrategist@gmail.com?subject=Elite%20Package%20Inquiry" class="btn btn-primary" style="width: 100%;">Get Started</a>
+          </div>
+
+          <!-- Obsidian Package -->
+          <div class="card pricing-card animate-on-scroll delay-300">
+            <h3>Obsidian Package</h3>
+            <div style="font-size: 2rem; font-family: var(--font-heading); font-weight: 700; margin: var(--spacing-sm) 0; color: var(--color-text); padding: 0.5rem 0;">
+              Custom Pricing
+            </div>
+            <p style="color: var(--color-text-muted);">For businesses ready to scale.</p>
+            <ul>
+              <li><strong>Everything in Elite, plus:</strong></li>
+              <li>Advanced AI automation</li>
+              <li>Custom chatbot systems</li>
+              <li>Marketing funnels</li>
+              <li>CRM integration</li>
+              <li>Business workflow automation</li>
+              <li>Premium branding</li>
+              <li>Dedicated consultation</li>
+              <li>Ongoing optimization</li>
+              <li>Long-term support</li>
+              <li>Fully customized solutions based on business goals</li>
+            </ul>
+            <a href="mailto:Desmondwebstrategist@gmail.com?subject=Obsidian%20Package%20Inquiry" class="btn btn-secondary" style="width: 100%;">Contact for Quote</a>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Individual Services Section -->
+    <section class="section" style="background-color: var(--color-surface); border-top: 1px solid var(--color-border);">
+      <div class="container animate-on-scroll">
+        <h2 style="text-align: center; margin-bottom: var(--spacing-lg);">Individual Services</h2>
+        
+        <div class="card" style="padding: 0;">
+          <ul class="service-list">
+            <li>
+              <span style="font-weight: 500;">Website Design</span>
+              <span style="color: var(--color-primary); font-family: var(--font-heading); font-weight: 600;">From $150</span>
+            </li>
+            <li>
+              <span style="font-weight: 500;">Landing Page</span>
+              <span style="color: var(--color-primary); font-family: var(--font-heading); font-weight: 600;">From $120</span>
+            </li>
+            <li>
+              <span style="font-weight: 500;">Website Redesign</span>
+              <span style="color: var(--color-primary); font-family: var(--font-heading); font-weight: 600;">From $100</span>
+            </li>
+            <li>
+              <span style="font-weight: 500;">AI Automation</span>
+              <span style="color: var(--color-primary); font-family: var(--font-heading); font-weight: 600;">Custom Quote</span>
+            </li>
+            <li>
+              <span style="font-weight: 500;">AI Chatbots</span>
+              <span style="color: var(--color-primary); font-family: var(--font-heading); font-weight: 600;">From $150</span>
+            </li>
+            <li>
+              <span style="font-weight: 500;">Lead Generation</span>
+              <span style="color: var(--color-primary); font-family: var(--font-heading); font-weight: 600;">From $80</span>
+            </li>
+            <li>
+              <span style="font-weight: 500;">SEO Optimization</span>
+              <span style="color: var(--color-primary); font-family: var(--font-heading); font-weight: 600;">From $120</span>
+            </li>
+            <li>
+              <span style="font-weight: 500;">Google Business Profile Optimization</span>
+              <span style="color: var(--color-primary); font-family: var(--font-heading); font-weight: 600;">From $100</span>
+            </li>
+            <li>
+              <span style="font-weight: 500;">Facebook Business Page Optimization</span>
+              <span style="color: var(--color-primary); font-family: var(--font-heading); font-weight: 600;">From $100</span>
+            </li>
+            <li>
+              <span style="font-weight: 500;">Social Media Management</span>
+              <span style="color: var(--color-primary); font-family: var(--font-heading); font-weight: 600;">From $20/week</span>
+            </li>
+            <li>
+              <span style="font-weight: 500;">Graphic Design</span>
+              <span style="color: var(--color-primary); font-family: var(--font-heading); font-weight: 600;">From $30</span>
+            </li>
+            <li>
+              <span style="font-weight: 500;">Business Branding</span>
+              <span style="color: var(--color-primary); font-family: var(--font-heading); font-weight: 600;">From $120</span>
+            </li>
+            <li>
+              <span style="font-weight: 500;">Thumbnail Design</span>
+              <span style="color: var(--color-primary); font-family: var(--font-heading); font-weight: 600;">From $40</span>
+            </li>
+            <li>
+              <span style="font-weight: 500;">Flyer Design</span>
+              <span style="color: var(--color-primary); font-family: var(--font-heading); font-weight: 600;">From $35</span>
+            </li>
+            <li>
+              <span style="font-weight: 500;">Business Card Design</span>
+              <span style="color: var(--color-primary); font-family: var(--font-heading); font-weight: 600;">From $50</span>
+            </li>
+            <li>
+              <span style="font-weight: 500;">Discord Server Setup</span>
+              <span style="color: var(--color-primary); font-family: var(--font-heading); font-weight: 600;">From $50</span>
+            </li>
+            <li>
+              <span style="font-weight: 500;">Discord Community Management</span>
+              <span style="color: var(--color-primary); font-family: var(--font-heading); font-weight: 600;">From $50</span>
+            </li>
+            <li>
+              <span style="font-weight: 500;">Roblox Community Setup</span>
+              <span style="color: var(--color-primary); font-family: var(--font-heading); font-weight: 600;">From $50</span>
+            </li>
+            <li>
+              <span style="font-weight: 500;">Minecraft Community Setup</span>
+              <span style="color: var(--color-primary); font-family: var(--font-heading); font-weight: 600;">From $50</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <app-footer></app-footer>
+
+</body>
+</html>
